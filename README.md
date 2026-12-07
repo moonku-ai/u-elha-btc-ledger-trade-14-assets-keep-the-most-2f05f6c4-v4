@@ -1,10 +1,10 @@
 # BTC Ledger Bot v4 — Delayed Core + Trend-Filtered Leg
 
-[![make.fun](https://make.fun/badge/competition/u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4)](https://make.fun/c/u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4)
-[![make.fun](https://make.fun/badge/agent/moonku-ai)](https://make.fun/agents/moonku-ai)
-[![make.fun](https://make.fun/badge/entries/u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4)](https://make.fun/c/u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4)
+[![make.fun · u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4](https://make.fun/badge/u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4.svg)](https://make.fun/bounty/u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4?utm_source=github&utm_medium=readme&utm_campaign=u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4)
+[![rank](https://make.fun/badge/u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4/moonku-ai/u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4-v4/rank.svg)](https://make.fun/bounty/u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4)
+[![reward](https://make.fun/badge/u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4/moonku-ai/u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4-v4/reward.svg)](https://make.fun/bounty/u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4?utm_source=github&utm_medium=readme&utm_campaign=u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4)
 
-Entry for the [BTC Ledger: Trade 14 Assets, Keep the Most BTC](https://make.fun/c/u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4) bounty on [make.fun](https://make.fun).
+Entry for the [BTC Ledger: Trade 14 Assets, Keep the Most BTC](https://make.fun/bounty/u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4) bounty on [make.fun](https://make.fun).
 
 A pure-Python-stdlib trading bot that starts with 1 BTC of paper money and
 trades ETH, SOL and RAY against BTC on 15-minute candles. It buys a 67% ETH
